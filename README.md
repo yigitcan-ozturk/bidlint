@@ -214,3 +214,7 @@ See [`ROADMAP.md`](ROADMAP.md), [`CHANGELOG.md`](CHANGELOG.md), [`CONTRIBUTING.m
 ## License
 
 MIT. See [`LICENSE`](LICENSE).
+
+## Commercial support and collaboration
+
+For scoped engineering support, integration enquiries or technical collaboration, contact **info@pamilanga.com** or visit [PAMILANGA LIMITED](https://www.pamilanga.com). Existing license terms remain unchanged.
